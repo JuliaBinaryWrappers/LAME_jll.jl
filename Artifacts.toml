@@ -1,160 +1,536 @@
 [[LAME]]
 arch = "aarch64"
-git-tree-sha1 = "ebbb9485b8a2f32f9ab907b08b38b039acaae6cf"
+git-tree-sha1 = "686f46dadd331e06c59cb33a0f7b546c014eb049"
 os = "macos"
+os_version = "20.0.0"
 
     [[LAME.download]]
-    sha256 = "4e5a9861d11f73e3ba59cc68cf4d8fed4a524575e4169320cfbadfd2e705cd27"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.aarch64-apple-darwin.tar.gz"
+    sha256 = "531246f7eebd92e984c327cb8abac62a8a8ab2e345abe5eba1579a958d251296"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.aarch64-apple-darwin20.tar.gz"
 [[LAME]]
 arch = "aarch64"
-git-tree-sha1 = "6ab3d0ec88a054941a0c8d9981d1a485b8983dfe"
+git-tree-sha1 = "4442f6158b5f35a05756f860e71783e065795978"
 libc = "glibc"
 os = "linux"
 
     [[LAME.download]]
-    sha256 = "2c9f5135bbbd403877b4c1f76dcd0dcad01e8ae4ddf893ea0438f22a047c83d5"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.aarch64-linux-gnu.tar.gz"
+    sha256 = "fb679162024b4c1608042c344c8c25aa1a4d4d60348ce00c05c49b36c0513b49"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.aarch64-linux-gnu.tar.gz"
 [[LAME]]
 arch = "aarch64"
-git-tree-sha1 = "774ee7f7f0fad88df6482f8cd0305c8e673ed897"
+git-tree-sha1 = "c9316cd1f50c0e37b957097f657832d176883130"
 libc = "musl"
 os = "linux"
 
     [[LAME.download]]
-    sha256 = "6d61431be7df4be5c0d0fb5381cb86b883644d8863b89abcafd94be964fb8c9e"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.aarch64-linux-musl.tar.gz"
+    sha256 = "cfabedabc4ebcb87f0d3b191573ccfb99846695212540f002879f83b9bd5b3d5"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.aarch64-linux-musl.tar.gz"
 [[LAME]]
 arch = "aarch64"
-git-tree-sha1 = "3949052e7f04e6915a3857a991a61c92360dfb5e"
+git-tree-sha1 = "f187bb12b5a540509e8f3f77226ee098a1568118"
 os = "freebsd"
+os_version = "14.1.0"
 
     [[LAME.download]]
-    sha256 = "16d75016fba6a38d43e199505ef07e0e27c4d3065081eb1d1a2d3e6991f05667"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "154055f99aebde23eed811e45d1e5d55d2d974d1caf6771824135329419a6c57"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.aarch64-unknown-freebsd14.1.tar.gz"
 [[LAME]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "3ccdaba7f2fe3dd5bbe149059001034dbb875855"
+git-tree-sha1 = "023d422b52c716bac3ea35c97e93ff108f4ea014"
 libc = "glibc"
 os = "linux"
 
     [[LAME.download]]
-    sha256 = "de5563bcbc9fb6042675f202a691fc81780c259cc891437ba4e1c76060a1c9a6"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "4b9315a68d80a32dda7051fea51ce03944731d33c0af14e5b1d708df6d8c117f"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.armv6l-linux-gnueabihf.tar.gz"
 [[LAME]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "33bf7eb901b17490da1d361feaec58a17b89c8c5"
+git-tree-sha1 = "5cba197f803160882bf484c9174996abb49d04ef"
 libc = "musl"
 os = "linux"
 
     [[LAME.download]]
-    sha256 = "e5a2f2a655514c49b18c368ec627297a2d93c9f8c9beb25fec8d41f8ec5c582a"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "6226471d8b2d6a6ed61336d44f0225c64033f1c3acf44e5ca6755af79684b0d6"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.armv6l-linux-musleabihf.tar.gz"
 [[LAME]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "f0587142a6f25a3874ee45630fee93c78a7b8d77"
+git-tree-sha1 = "cc269d9edd6444e12877b10eacbf6a053a4cabf4"
 libc = "glibc"
 os = "linux"
 
     [[LAME.download]]
-    sha256 = "8caeed48bf2c3e91c0a33d1f601f81eba5cec04e25c7ff192e8a1233c9e30242"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "5a9dab958ac00b0e89d78725ece4ad8ffb1e0a468e410768ac45eed2a40ae26b"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.armv7l-linux-gnueabihf.tar.gz"
 [[LAME]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "ca0400d86f4aff3195e6994795ca36b456071e66"
+git-tree-sha1 = "34d5bdcbb7d47dfc6ac7fbdb43202a5e07243261"
 libc = "musl"
 os = "linux"
 
     [[LAME.download]]
-    sha256 = "d0986de2baaca7c8fd5da5369660901ba7581636cebd8fd7cec9eaa6f2a86eaa"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "baaff66e883638dd38a31cd5470a8a7d24727e8186a384a5a40de9ef53fd19ce"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.armv7l-linux-musleabihf.tar.gz"
 [[LAME]]
 arch = "i686"
-git-tree-sha1 = "c2aaf38c4fcb2c211f2de818b1e159884997921f"
+git-tree-sha1 = "6bda27a6c00cc58ea5a6ba2de1fc76b6c2b6f47e"
 libc = "glibc"
 os = "linux"
 
     [[LAME.download]]
-    sha256 = "e0789a6387c495d971e0d0152b242606b7af24814a3af5847be0e53fd08b0db2"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.i686-linux-gnu.tar.gz"
+    sha256 = "60dbc67a8687a9af46e193f67078da9c5dd2025174c5f1555769bdf4117e4842"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.i686-linux-gnu.tar.gz"
 [[LAME]]
 arch = "i686"
-git-tree-sha1 = "ed378c388bf96b7d59372b5f1ca1fdcade9a2792"
+git-tree-sha1 = "18f518af9f92f14e9040c8699703f07bd49d5a84"
 libc = "musl"
 os = "linux"
 
     [[LAME.download]]
-    sha256 = "5bd44368e9c4d2cc1e1b2b9b89d16600355862859fdca243841fcaa5a93e5d1a"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.i686-linux-musl.tar.gz"
+    sha256 = "e35cad76059aa8160ff8198a6532999f082232c61f07b79b30070124c0f4757e"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.i686-linux-musl.tar.gz"
 [[LAME]]
 arch = "i686"
-git-tree-sha1 = "b672ab10dbc533621ebd86b13498b626ed2870f7"
+git-tree-sha1 = "d044557adeef71d0d596d0fafc1ffddb295c2a38"
+libc = "msvcrt"
 os = "windows"
 
     [[LAME.download]]
-    sha256 = "919645359e5141e7e0c6d3dd1e95fe4c03f6e1d808ff7e784c56cacb4a802982"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.i686-w64-mingw32.tar.gz"
+    sha256 = "57653950d4302731f7e7049fc3263c3b8e505ba0c045d5c9673b857428cea602"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.i686-w64-mingw32.tar.gz"
 [[LAME]]
 arch = "powerpc64le"
-git-tree-sha1 = "8ee886ca74a19f3d4dd928f49ffc4a28ba03a6d5"
+git-tree-sha1 = "bc890e1c46b88f3b8873de90c39c7780a93654a3"
 libc = "glibc"
 os = "linux"
 
     [[LAME.download]]
-    sha256 = "35abdd817c14f8181571994aa904d2f6ff849ee623158a129a40c28b86f62cec"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "693aa4b4bd3fd55b90826493d0b8cb1c859cedf5eaf6392d0cc6bf75c6fecbd3"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.powerpc64le-linux-gnu.tar.gz"
 [[LAME]]
 arch = "riscv64"
-git-tree-sha1 = "02cf215ea11021b35a00bc8c716541d92a45883b"
+git-tree-sha1 = "a48622ccfc6dade336a4971046e4f2d4802421ad"
 libc = "glibc"
 os = "linux"
 
     [[LAME.download]]
-    sha256 = "bb5357d9e067ef78b1ba6eb0b535b2ae6f22f52593023312fe9992e4538dea9d"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.riscv64-linux-gnu.tar.gz"
+    sha256 = "f14eeb1806dc616abb8d00da2763c36cf90cd7978a13f81dd406462f2c729b5e"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.riscv64-linux-gnu.tar.gz"
 [[LAME]]
 arch = "x86_64"
-git-tree-sha1 = "8c132fe5059ed4f3dac6a13f9f185c40c95d2070"
+git-tree-sha1 = "590d680fee1e3a099c4ce81405640bfbb47af7b4"
 os = "macos"
+os_version = "14.0.0"
 
     [[LAME.download]]
-    sha256 = "9e805904143a35ee8254d0476aeb83ca8ecfc3b921c2aa4288734a6ed870ed47"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.x86_64-apple-darwin.tar.gz"
+    sha256 = "f27348abdb900ccf7574290196372f3906cf26bfcb20ca0a588cbac6192e269a"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.x86_64-apple-darwin14.tar.gz"
 [[LAME]]
 arch = "x86_64"
-git-tree-sha1 = "c8a20a2030f10b70947d8d2a6bff7f8b5f343fe9"
+git-tree-sha1 = "e6ef684db76d440b731f3b86808e57d480b99c20"
 libc = "glibc"
 os = "linux"
 
     [[LAME.download]]
-    sha256 = "d3d39cc049655810b16fdfd49a946d01261396e86ad0d6c2b79b7360166efffd"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.x86_64-linux-gnu.tar.gz"
+    sha256 = "c9284f1f27547f3bb460b6eaea05ead890b5641ee827306962ddfc566cdbc383"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.x86_64-linux-gnu.tar.gz"
 [[LAME]]
 arch = "x86_64"
-git-tree-sha1 = "20dd12b251be119395788d9a8a6e29dd3355c147"
+git-tree-sha1 = "a1e2e0051efe3bd56b9dbd9c8e235b2cf40b7d6b"
 libc = "musl"
 os = "linux"
 
     [[LAME.download]]
-    sha256 = "6b5046ca511784843c363f5f4756563a391fa231009e49b694e80b187bd4133b"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.x86_64-linux-musl.tar.gz"
+    sha256 = "0e928a6450920876c790d6707a30acd5fd8c68036921b7df4b9bfc049057129b"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.x86_64-linux-musl.tar.gz"
 [[LAME]]
 arch = "x86_64"
-git-tree-sha1 = "495577983c7c90f8eca00797c36f42df0ca65479"
+git-tree-sha1 = "0f7083819f6a6aa7ca08776669759970f5739a85"
 os = "freebsd"
+os_version = "14.1.0"
 
     [[LAME.download]]
-    sha256 = "0cedb6af813c587bdf1d4cd6ee82eb0d28c2c867a49587ec744c9b564c347e59"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "4413f7db692b6b95f902993345ae0302985a7dd0526b37778ad0a646494ff851"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.x86_64-unknown-freebsd14.1.tar.gz"
 [[LAME]]
 arch = "x86_64"
-git-tree-sha1 = "81ad3b6f8af8fa057c1a9640ca91454b669b342b"
+git-tree-sha1 = "e36e5da036e9a183773ab5d403fe7ce7c4d1a408"
+libc = "msvcrt"
 os = "windows"
 
     [[LAME.download]]
-    sha256 = "e650deb6978086bde7ab5852d9190b4cec83aa9196c129a2a3a34370fde10b17"
-    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.100.3+0/LAME.v3.100.3.x86_64-w64-mingw32.tar.gz"
+    sha256 = "85237c5172c18e66c40f6b1f93e9f616174257bd6ebfafeb04427de94aab2392"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.x86_64-w64-mingw32.tar.gz"
+
+[[LAME-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "6d5f2c3541e1fb1deda3053e1ddad8768cbf1ce8"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[LAME-build_log.download]]
+    sha256 = "ce50c4cb4e859ab48f3e132cd4b19ac9dd9b9a8a2231b0a264838b547d9f649d"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.aarch64-apple-darwin20.tar.gz"
+[[LAME-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "a55323ce9dc53cf61c4a4bf6f2e8422e818b308d"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-build_log.download]]
+    sha256 = "228ddcf4185dad35858d93ce61a918bb82755d1378303b05f99f931769683715"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.aarch64-linux-gnu.tar.gz"
+[[LAME-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "28caaf9423a998419c6409a7ccc7a612e769350c"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[LAME-build_log.download]]
+    sha256 = "b8bbe24acb4b249ad337f64d9eb12a1e6b9c027adc845ed56e16d656dcc7053c"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.aarch64-linux-musl.tar.gz"
+[[LAME-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "f6ea817f7bc82aca2c70fe48d5f51f6a5d6500a9"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[LAME-build_log.download]]
+    sha256 = "f7c67e97d37fbd018b1f51ce4d27aa85def68dee9c05dadc64a85ee2c7b72c0c"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.aarch64-unknown-freebsd14.1.tar.gz"
+[[LAME-build_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "8c1d84dd76a46037bd82d2ade2ced40e21201957"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-build_log.download]]
+    sha256 = "1908e7899146c9d855059e5d7c2661e607cb5b21172f2de7fb2bbe44973247df"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.armv6l-linux-gnueabihf.tar.gz"
+[[LAME-build_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "a3e178188e2ee15e8268cb63f92d820231b35fff"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[LAME-build_log.download]]
+    sha256 = "d6baf2d05111081c11843bd9847187faff40b0e47f4d76ecc420bb884d9801da"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.armv6l-linux-musleabihf.tar.gz"
+[[LAME-build_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "b7b4205217593e7128f225e8fb6a97571fbb2af1"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-build_log.download]]
+    sha256 = "837dc93f7a1a6cb44babf7e68622986d7c005c0bc7c69950db8db1bca731052b"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.armv7l-linux-gnueabihf.tar.gz"
+[[LAME-build_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "9528f903d42d7e8871f536d0117fcc2b541a5b85"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[LAME-build_log.download]]
+    sha256 = "e87430f6659bc0b98b5b39bfe993894b2c2448e70182ed8c6468b58dba48d931"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.armv7l-linux-musleabihf.tar.gz"
+[[LAME-build_log]]
+arch = "i686"
+git-tree-sha1 = "2bcc852dcaeddc4742acfedc371246e66e6a6f0f"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-build_log.download]]
+    sha256 = "d3a09b3dc5e68c26098cc199e035616e4d946717b07beaf3bdb3dc5b302f7f22"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.i686-linux-gnu.tar.gz"
+[[LAME-build_log]]
+arch = "i686"
+git-tree-sha1 = "7372ec2d0daf4f842d3d24597feac665ec912d51"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[LAME-build_log.download]]
+    sha256 = "33896f41831965142606ba4d14e2e1ccf32b8d2e013c578637df92bc8ffe805b"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.i686-linux-musl.tar.gz"
+[[LAME-build_log]]
+arch = "i686"
+git-tree-sha1 = "af54d5c46d917ec9933e65afe64856f774361f63"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[LAME-build_log.download]]
+    sha256 = "5de0eb17cc257d3c6c7a4bebaa20bc1440520ade6b22bc4e1b0ada4f535cbc7f"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.i686-w64-mingw32.tar.gz"
+[[LAME-build_log]]
+arch = "powerpc64le"
+git-tree-sha1 = "4590a566eba34f393837278ad7efa3608c433a88"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-build_log.download]]
+    sha256 = "f7d455dad4addd28ecb0094a75b625121db2a4020637b3e586f3766c4be37b09"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.powerpc64le-linux-gnu.tar.gz"
+[[LAME-build_log]]
+arch = "riscv64"
+git-tree-sha1 = "5648a3a7b5cf9953c2e808396ddb76f5cefb16ec"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-build_log.download]]
+    sha256 = "8cdf2a18adfd3e55e52efbbc30eaaf4c7aa007ab09511265d32a97b630c4005f"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.riscv64-linux-gnu.tar.gz"
+[[LAME-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "213e932b6e3cce084b57bc219309cee4abe90891"
+lazy = true
+os = "macos"
+os_version = "14.0.0"
+
+    [[LAME-build_log.download]]
+    sha256 = "b306e332c7ff5bd4eb9bd7c43972c281eb6827ba5f12c58bd69d501f5669efc9"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.x86_64-apple-darwin14.tar.gz"
+[[LAME-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "83e73f2ae7497b7da78ec90cf13c2f0a4aa9fc5d"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-build_log.download]]
+    sha256 = "e7f8e59fd37515329e92aba648d8330bca0050d8ffad6116455a6bf3768a0fbf"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.x86_64-linux-gnu.tar.gz"
+[[LAME-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "148617c3208626817556bef52533502dcc4ed4ca"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[LAME-build_log.download]]
+    sha256 = "ec3583a67840a2463b1e8dff4e49000f672a898e322552ff630ec6031984e795"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.x86_64-linux-musl.tar.gz"
+[[LAME-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "49e7b48e169fea93da00e263d5040d7661fc920c"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[LAME-build_log.download]]
+    sha256 = "bd1feb9ed9e3f1aa63f91842c65fad38c33415bb21ffa8df2a42a0f1291802cd"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.x86_64-unknown-freebsd14.1.tar.gz"
+[[LAME-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "4b29f01ebb22c3416867b23e35de7f804a9e1902"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[LAME-build_log.download]]
+    sha256 = "b56ef02c7cc4c0ab79e7036981f17afbc613c104af6dc6d10f62435100d1728a"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.x86_64-w64-mingw32.tar.gz"
+
+[[LAME-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "6713f4a823ddb452368a75b8db8cab35e82088e6"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[LAME-extract_log.download]]
+    sha256 = "49987ea84d3799642946a665c80d46801b34783f7df9fd1bb1b3a35239e3b9c7"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.aarch64-apple-darwin20.tar.gz"
+[[LAME-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "092d1fe8ba2acad72e7e9db366dcdb8ef5aaab01"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-extract_log.download]]
+    sha256 = "75030c02a6d3ddeeb5f0487bf11cbd4224dd7bbb260afa475fbe8b4e241e0bc9"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.aarch64-linux-gnu.tar.gz"
+[[LAME-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "47e694a472f62779b6438a22015d59548f4321e7"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[LAME-extract_log.download]]
+    sha256 = "e236c61785be348d2dfbb4fbb590490dcf7eef6d0d5402f57e02b2c4541c3ede"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.aarch64-linux-musl.tar.gz"
+[[LAME-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "67016066ce96bf01704e07e59cade688404bbd0b"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[LAME-extract_log.download]]
+    sha256 = "51b5ae33b94a6b40aa724dbcf4fa71e4d7bcb33670abb8ea2b4051beafcb74a2"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.aarch64-unknown-freebsd14.1.tar.gz"
+[[LAME-extract_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "d5c2b2b06cc8b81ef5c3f02360a2b64cff839ff6"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-extract_log.download]]
+    sha256 = "87470e172b119ee2c957dfe15f48d07aa811430ac238d9968a1666dca96fb205"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.armv6l-linux-gnueabihf.tar.gz"
+[[LAME-extract_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "747534061884cb1e044eb32550b552b2e5d321e9"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[LAME-extract_log.download]]
+    sha256 = "e29e63030d709d898f793b2f4592a8f4a4c86789b79aa041b68e85c0a18eaaed"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.armv6l-linux-musleabihf.tar.gz"
+[[LAME-extract_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "9d929116e3a2fc8147ffb25b4403760b61350723"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-extract_log.download]]
+    sha256 = "885730827b9d7b4d7cfeaec1a34b45932d1d47c30b37b06ae559fd6591ecd40e"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.armv7l-linux-gnueabihf.tar.gz"
+[[LAME-extract_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "11fdd287307dc63c79ba77656d0d5d48a8dde1e9"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[LAME-extract_log.download]]
+    sha256 = "6db524b8a58cc4b92c32fcbbad770e4a282c61836de179d73637acd6fe7453eb"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.armv7l-linux-musleabihf.tar.gz"
+[[LAME-extract_log]]
+arch = "i686"
+git-tree-sha1 = "d424f8293fddd6008428639c7f16f6948d250871"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-extract_log.download]]
+    sha256 = "8604ac8138576b8c30038b5a94fa815e11c7655fe839e53d344f567effe3e8a9"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.i686-linux-gnu.tar.gz"
+[[LAME-extract_log]]
+arch = "i686"
+git-tree-sha1 = "51bfb19383b491f95a894eae4adba6946f001e05"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[LAME-extract_log.download]]
+    sha256 = "60f0add7ada1c30f919a1d4424a1e6e8e8d92ddbf70dbea839f44147031047f7"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.i686-linux-musl.tar.gz"
+[[LAME-extract_log]]
+arch = "i686"
+git-tree-sha1 = "b05e9dd2608a7509def80143e852cf32a69e05a2"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[LAME-extract_log.download]]
+    sha256 = "e336ba5aab76cd39003ae064c0a8d3ac8a16b2fe2066aea9f1acb1c7b67d768a"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.i686-w64-mingw32.tar.gz"
+[[LAME-extract_log]]
+arch = "powerpc64le"
+git-tree-sha1 = "8779711acfcd6980a872b09ad23fcd9d86812554"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-extract_log.download]]
+    sha256 = "fbffa3a5f576ff1c1342ec7ff4cb04431315bd51c5ef54bdca30a0061a489c31"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.powerpc64le-linux-gnu.tar.gz"
+[[LAME-extract_log]]
+arch = "riscv64"
+git-tree-sha1 = "8a5784b626efbd5e389efd76e81a5f432beff479"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-extract_log.download]]
+    sha256 = "ea777f6f260c4d73eb96886fd77e3762035572fab9d66d5ed0f522593035ca45"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.riscv64-linux-gnu.tar.gz"
+[[LAME-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "31d3c20aea864baeedbe698dbb78da8d73418f21"
+lazy = true
+os = "macos"
+os_version = "14.0.0"
+
+    [[LAME-extract_log.download]]
+    sha256 = "f64de5097eb5298f5463af4b296ad64ed4c13f66eddbb2b8387de4913c84cd06"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.x86_64-apple-darwin14.tar.gz"
+[[LAME-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "f7ffbf3fe24397db26c3013423c41dc3f448c95d"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LAME-extract_log.download]]
+    sha256 = "86d9a1ff63ee8f90df4e0f7f7e369c4feab4b4d2c0828dce2968fc05c14906a8"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.x86_64-linux-gnu.tar.gz"
+[[LAME-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "3396b13c4094b738b95dccdc5aaf5d6f53902d68"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[LAME-extract_log.download]]
+    sha256 = "41b7e40f1ede71ebe5687cbda0d1c8e6c9a914f8b50ba86a4c86f423cbc86c49"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.x86_64-linux-musl.tar.gz"
+[[LAME-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "762ecad1e446bc776c6ed792bf0d0a7c8dedcf53"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[LAME-extract_log.download]]
+    sha256 = "bf50bb893b04867a933252db29593bab78dee31e51dd990839e59ec712bb1692"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.x86_64-unknown-freebsd14.1.tar.gz"
+[[LAME-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "8713cbc4a796554e54c7f2db8f5985124dbec927"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[LAME-extract_log.download]]
+    sha256 = "3b6c91ee2f27e7c6d281b2aa0f34a4f57fbe8af6ff7ae1d92d248f1c0969369d"
+    url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.x86_64-w64-mingw32.tar.gz"
