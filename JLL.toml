@@ -1,4 +1,4 @@
-version = "3.101.0"
+version = "4.1.0"
 format_version = "1.0"
 name = "LAME"
 julia_compat = "1.10"
@@ -8,14 +8,14 @@ platform_augmentation_code = ""
 name = "LAME"
 platform = "x86_64-linux-gnu"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:e6ef684db76d440b731f3b86808e57d480b99c20"
+    treehash = "sha1:0d3bbed6a7c43c1bd3c289eed2a0a1aefbebd2e4"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:c9284f1f27547f3bb460b6eaea05ead890b5641ee827306962ddfc566cdbc383"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.x86_64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:adc73f48436914aa3d99cbe0f0e08d663b833a5e9225a5a62cae94b2de91a403"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.x86_64-linux-gnu.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -40,22 +40,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:f7ffbf3fe24397db26c3013423c41dc3f448c95d"
+    treehash = "sha1:791a469b1a631c0ed1b0dffe4f92ec7ecd21b3ed"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:86d9a1ff63ee8f90df4e0f7f7e369c4feab4b4d2c0828dce2968fc05c14906a8"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.x86_64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:98643251deef6581da4cdb0f99838177c08c4138bb9b0d1b2add895bb777e081"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.x86_64-linux-gnu.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:83e73f2ae7497b7da78ec90cf13c2f0a4aa9fc5d"
+    treehash = "sha1:01c1bd57c364cb6c3f4811f9f2ea0802028a944c"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:e7f8e59fd37515329e92aba648d8330bca0050d8ffad6116455a6bf3768a0fbf"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.x86_64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:168f3530189d951e28c93a2e693f468f70eced7a0148143f24c27dfcfd87dbd3"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.x86_64-linux-gnu.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -67,14 +67,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "i686-linux-gnu"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:6bda27a6c00cc58ea5a6ba2de1fc76b6c2b6f47e"
+    treehash = "sha1:84160054d419991ad8f39174f8953c5876f838a5"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:60dbc67a8687a9af46e193f67078da9c5dd2025174c5f1555769bdf4117e4842"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.i686-linux-gnu.tar.gz"
+        tarball_hash = "sha256:a54ab6f6df5200221d8f65773234d43f8e7fee9fe5ca9a38e98c2ce1ff526442"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.i686-linux-gnu.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -99,22 +99,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:d424f8293fddd6008428639c7f16f6948d250871"
+    treehash = "sha1:b2c35a783be9ae0106b82a117e012bc94c343b4b"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:8604ac8138576b8c30038b5a94fa815e11c7655fe839e53d344f567effe3e8a9"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.i686-linux-gnu.tar.gz"
+        tarball_hash = "sha256:c69e429426e26c87fc4c047642c33055533e6002b5312f8215ed9c690415c764"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.i686-linux-gnu.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:2bcc852dcaeddc4742acfedc371246e66e6a6f0f"
+    treehash = "sha1:666e5f519b919fd9dca011d13780bfb98643f931"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:d3a09b3dc5e68c26098cc199e035616e4d946717b07beaf3bdb3dc5b302f7f22"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.i686-linux-gnu.tar.gz"
+        tarball_hash = "sha256:da08fd76deaeccacdc17894f2795f8adb6d53d3651e608b5e2bc8bbc312fd230"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.i686-linux-gnu.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -126,14 +126,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "aarch64-linux-gnu"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:4442f6158b5f35a05756f860e71783e065795978"
+    treehash = "sha1:833284d6e894e30557205268bc7feab45ead8f28"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:fb679162024b4c1608042c344c8c25aa1a4d4d60348ce00c05c49b36c0513b49"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.aarch64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:0af3bf44988a42821539f4f4f8af2513dd804bc5b2427000c2af3bfa830b7664"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.aarch64-linux-gnu.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -158,22 +158,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:092d1fe8ba2acad72e7e9db366dcdb8ef5aaab01"
+    treehash = "sha1:04ed5f71a1e86de259fcb2e571ef5cc8b8cec4cb"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:75030c02a6d3ddeeb5f0487bf11cbd4224dd7bbb260afa475fbe8b4e241e0bc9"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.aarch64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:96225a9e86d17867394c9d5a47c33ef467d14c6cb600b6bf5e9d93b96f994392"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.aarch64-linux-gnu.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:a55323ce9dc53cf61c4a4bf6f2e8422e818b308d"
+    treehash = "sha1:00e0c37b49d29b49fdac21722e999d81e3f8c002"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:228ddcf4185dad35858d93ce61a918bb82755d1378303b05f99f931769683715"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.aarch64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:c27be870e31f2303e466fb61877b826bdba4feef0f648901b3582940b6a8f6ac"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.aarch64-linux-gnu.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -185,14 +185,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "armv6l-linux-gnueabihf"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:023d422b52c716bac3ea35c97e93ff108f4ea014"
+    treehash = "sha1:61cb29cb10a3d06a2928a33314ac6933440434f5"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:4b9315a68d80a32dda7051fea51ce03944731d33c0af14e5b1d708df6d8c117f"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.armv6l-linux-gnueabihf.tar.gz"
+        tarball_hash = "sha256:2836818eeb24c6dcbc3b4761f6f52d0bd2890cac69e61562d45f1a8dbacce00a"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.armv6l-linux-gnueabihf.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -217,22 +217,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:d5c2b2b06cc8b81ef5c3f02360a2b64cff839ff6"
+    treehash = "sha1:9dd8ef9dee7da1516e7b40f1ebf328be2ebefb2b"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:87470e172b119ee2c957dfe15f48d07aa811430ac238d9968a1666dca96fb205"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.armv6l-linux-gnueabihf.tar.gz"
+        tarball_hash = "sha256:19831c7a358640f2716e4ded85559e0aaed7bd57850ee3efd2a0cdeb03362de7"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.armv6l-linux-gnueabihf.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:8c1d84dd76a46037bd82d2ade2ced40e21201957"
+    treehash = "sha1:c2e4265a8afa6e9c6ea62b30d737886857fdfadd"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:1908e7899146c9d855059e5d7c2661e607cb5b21172f2de7fb2bbe44973247df"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.armv6l-linux-gnueabihf.tar.gz"
+        tarball_hash = "sha256:4a40030f36c1d314828697b4fedf75647cfb7410d9c451726135996cfb227eea"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.armv6l-linux-gnueabihf.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -244,14 +244,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "armv7l-linux-gnueabihf"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:cc269d9edd6444e12877b10eacbf6a053a4cabf4"
+    treehash = "sha1:5f7a57dc4b7528d9feba53964c811e69143bef29"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:5a9dab958ac00b0e89d78725ece4ad8ffb1e0a468e410768ac45eed2a40ae26b"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.armv7l-linux-gnueabihf.tar.gz"
+        tarball_hash = "sha256:1f7302293362ba9211fb57b79c90883f02fe900c857b4c450d4db1217bd865b3"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.armv7l-linux-gnueabihf.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -276,22 +276,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:9d929116e3a2fc8147ffb25b4403760b61350723"
+    treehash = "sha1:ed0641fdcc5f5e620f0ea7f10052fe801cef17ec"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:885730827b9d7b4d7cfeaec1a34b45932d1d47c30b37b06ae559fd6591ecd40e"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.armv7l-linux-gnueabihf.tar.gz"
+        tarball_hash = "sha256:15ec6e6821d491e79955269ee45fd777e7e895fa0bd12bf51c1a1ba586149c7f"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.armv7l-linux-gnueabihf.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:b7b4205217593e7128f225e8fb6a97571fbb2af1"
+    treehash = "sha1:3ac54b03a1e425d0bda72960a8b03bba512674b5"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:837dc93f7a1a6cb44babf7e68622986d7c005c0bc7c69950db8db1bca731052b"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.armv7l-linux-gnueabihf.tar.gz"
+        tarball_hash = "sha256:9de464adf7819ebff8e1d60b52797dd84bf857cf5a4dc02aa8f49c94697b7797"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.armv7l-linux-gnueabihf.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -303,14 +303,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "powerpc64le-linux-gnu"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:bc890e1c46b88f3b8873de90c39c7780a93654a3"
+    treehash = "sha1:7e2a634c29d47e68df2550772574cbb1bfa71358"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:693aa4b4bd3fd55b90826493d0b8cb1c859cedf5eaf6392d0cc6bf75c6fecbd3"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.powerpc64le-linux-gnu.tar.gz"
+        tarball_hash = "sha256:8e47fa28e282b160e1f245b3d754137eb0d74952251525c17980d859db3e6c12"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.powerpc64le-linux-gnu.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -335,22 +335,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:8779711acfcd6980a872b09ad23fcd9d86812554"
+    treehash = "sha1:3269f702faffc1068d060f770d97b422dafc2c1a"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:fbffa3a5f576ff1c1342ec7ff4cb04431315bd51c5ef54bdca30a0061a489c31"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.powerpc64le-linux-gnu.tar.gz"
+        tarball_hash = "sha256:f34ed98d4e31cb7ba5e6929337127f1035e632d97f9db859da11a7285c5578bf"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.powerpc64le-linux-gnu.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:4590a566eba34f393837278ad7efa3608c433a88"
+    treehash = "sha1:fb81ac63c57326b6e1c5f2e5f2c685f16b8be41f"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:f7d455dad4addd28ecb0094a75b625121db2a4020637b3e586f3766c4be37b09"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.powerpc64le-linux-gnu.tar.gz"
+        tarball_hash = "sha256:bb7b903268c6bee340547e263f199b949fc7cfdd7619da2bc4afee038ddba9d3"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.powerpc64le-linux-gnu.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -362,14 +362,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "riscv64-linux-gnu"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:a48622ccfc6dade336a4971046e4f2d4802421ad"
+    treehash = "sha1:f75aacd47fc86ce97f9f0856c19d6af10813ffb0"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:f14eeb1806dc616abb8d00da2763c36cf90cd7978a13f81dd406462f2c729b5e"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.riscv64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:416555ea2d217d110ce679f645317e2c997a21d48645a5cb9d50a1062253c864"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.riscv64-linux-gnu.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -394,22 +394,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:8a5784b626efbd5e389efd76e81a5f432beff479"
+    treehash = "sha1:a6719d6a3f92501f97fb1cfa669d1e13111b2c93"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:ea777f6f260c4d73eb96886fd77e3762035572fab9d66d5ed0f522593035ca45"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.riscv64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:100d2c87b9cefb206cb3ca69ca2b075ccdc3ee9c69bfc0cacd3e362be92cdbec"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.riscv64-linux-gnu.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:5648a3a7b5cf9953c2e808396ddb76f5cefb16ec"
+    treehash = "sha1:283e098d0b57af9269c80eba0075050951dbd906"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:8cdf2a18adfd3e55e52efbbc30eaaf4c7aa007ab09511265d32a97b630c4005f"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.riscv64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:0b599193dc9c441604f24db07b6e9ed7308d3432d15c0a40607cc62340bf5aa0"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.riscv64-linux-gnu.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -421,14 +421,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "x86_64-linux-musl"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:a1e2e0051efe3bd56b9dbd9c8e235b2cf40b7d6b"
+    treehash = "sha1:a8ef4f337b652f877e7f226fba309f5d3c47baa9"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:0e928a6450920876c790d6707a30acd5fd8c68036921b7df4b9bfc049057129b"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.x86_64-linux-musl.tar.gz"
+        tarball_hash = "sha256:950149177d8a5243a355be0f4d0875e12c6674097ba198b13b8b9c1421d1fa0d"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.x86_64-linux-musl.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -453,22 +453,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:3396b13c4094b738b95dccdc5aaf5d6f53902d68"
+    treehash = "sha1:dc6808ddbdaac691a430354e3a377faa11703010"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:41b7e40f1ede71ebe5687cbda0d1c8e6c9a914f8b50ba86a4c86f423cbc86c49"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.x86_64-linux-musl.tar.gz"
+        tarball_hash = "sha256:49dc9303d0ee81c0e3faa830e90df55f01aef3df740d646bf416ee442a89dd7b"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.x86_64-linux-musl.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:148617c3208626817556bef52533502dcc4ed4ca"
+    treehash = "sha1:4edcde41b6a2a086b1c4e637a2a854fa188b5fb7"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:ec3583a67840a2463b1e8dff4e49000f672a898e322552ff630ec6031984e795"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.x86_64-linux-musl.tar.gz"
+        tarball_hash = "sha256:6520183a7d59ff64709a9ba62f80f738244e17ae2817d099e127aebedf8c8955"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.x86_64-linux-musl.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -480,14 +480,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "i686-linux-musl"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:18f518af9f92f14e9040c8699703f07bd49d5a84"
+    treehash = "sha1:45fdb6ce6e8c6c990322075605301dd1bc9b828f"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:e35cad76059aa8160ff8198a6532999f082232c61f07b79b30070124c0f4757e"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.i686-linux-musl.tar.gz"
+        tarball_hash = "sha256:f7e958091119aded7026675494485de0e2934ba202ec777462884e425f5fb666"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.i686-linux-musl.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -512,22 +512,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:51bfb19383b491f95a894eae4adba6946f001e05"
+    treehash = "sha1:1458925ca9888c48c3c0432ffb84638e27f36460"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:60f0add7ada1c30f919a1d4424a1e6e8e8d92ddbf70dbea839f44147031047f7"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.i686-linux-musl.tar.gz"
+        tarball_hash = "sha256:1bde980cc32bf9b2a3128629de8084194e6357ee6bc241a0a967768254cf5368"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.i686-linux-musl.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:7372ec2d0daf4f842d3d24597feac665ec912d51"
+    treehash = "sha1:4c7179ce18e391dc17b47d2f4a809e8ad8068db5"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:33896f41831965142606ba4d14e2e1ccf32b8d2e013c578637df92bc8ffe805b"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.i686-linux-musl.tar.gz"
+        tarball_hash = "sha256:e8b1c3b020b6d5f13eeb4e41600db1986ef5b9dbb9552714a4299adb606b651f"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.i686-linux-musl.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -539,14 +539,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "aarch64-linux-musl"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:c9316cd1f50c0e37b957097f657832d176883130"
+    treehash = "sha1:c8a2c343e9dc331bf67fc54f492d0d4d25b30050"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:cfabedabc4ebcb87f0d3b191573ccfb99846695212540f002879f83b9bd5b3d5"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.aarch64-linux-musl.tar.gz"
+        tarball_hash = "sha256:4f616af82235853276b73fd131172daa898d99522539d96babdc44581af5478c"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.aarch64-linux-musl.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -571,22 +571,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:47e694a472f62779b6438a22015d59548f4321e7"
+    treehash = "sha1:e6f33df787dd79b6f0d877891969ce94620fda48"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:e236c61785be348d2dfbb4fbb590490dcf7eef6d0d5402f57e02b2c4541c3ede"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.aarch64-linux-musl.tar.gz"
+        tarball_hash = "sha256:92cae812bbb95b1f2a8d1e2b26d364cfc8722d1cce168c49d812a2f872a74154"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.aarch64-linux-musl.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:28caaf9423a998419c6409a7ccc7a612e769350c"
+    treehash = "sha1:6f004c7e2fdeb221b78b0e95c404b0dadbc9f156"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:b8bbe24acb4b249ad337f64d9eb12a1e6b9c027adc845ed56e16d656dcc7053c"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.aarch64-linux-musl.tar.gz"
+        tarball_hash = "sha256:be0ea1b7c5087c1ef6946e03088714b7855786cf638b75789c283beb74004094"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.aarch64-linux-musl.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -598,14 +598,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "armv6l-linux-musleabihf"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:5cba197f803160882bf484c9174996abb49d04ef"
+    treehash = "sha1:d6b4d5d97a2518280f2201ee3d5e791e771d6142"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:6226471d8b2d6a6ed61336d44f0225c64033f1c3acf44e5ca6755af79684b0d6"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.armv6l-linux-musleabihf.tar.gz"
+        tarball_hash = "sha256:4caec5b6aa8a9c4f8b2f520f92512ad041e9fdbfce8bb1ad4b17568da0afc4ce"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.armv6l-linux-musleabihf.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -630,22 +630,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:747534061884cb1e044eb32550b552b2e5d321e9"
+    treehash = "sha1:0f852ea5666c229f7f7db7ee55b92d2efbe5a075"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:e29e63030d709d898f793b2f4592a8f4a4c86789b79aa041b68e85c0a18eaaed"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.armv6l-linux-musleabihf.tar.gz"
+        tarball_hash = "sha256:07cffaea95cec24d44ecec965330b1a9df4cde09f0ad7dc09cddcb6ca93191cf"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.armv6l-linux-musleabihf.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:a3e178188e2ee15e8268cb63f92d820231b35fff"
+    treehash = "sha1:3701cfed679ac14a251045aa9c27118c2865502d"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:d6baf2d05111081c11843bd9847187faff40b0e47f4d76ecc420bb884d9801da"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.armv6l-linux-musleabihf.tar.gz"
+        tarball_hash = "sha256:2acdbb9dc2b4926eedb3ed1fb6833d87007b44126b75aebbb15a4934f3576759"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.armv6l-linux-musleabihf.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -657,14 +657,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "armv7l-linux-musleabihf"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:34d5bdcbb7d47dfc6ac7fbdb43202a5e07243261"
+    treehash = "sha1:d64a6d49a7631c58b6c68e6cf14b717e871f2df8"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:baaff66e883638dd38a31cd5470a8a7d24727e8186a384a5a40de9ef53fd19ce"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.armv7l-linux-musleabihf.tar.gz"
+        tarball_hash = "sha256:c0267dffdbc27eb85e7bb5762272d08265e2159fd0e4a974aabf816e37939e0f"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.armv7l-linux-musleabihf.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -689,22 +689,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:11fdd287307dc63c79ba77656d0d5d48a8dde1e9"
+    treehash = "sha1:e7e94c0097a10294ca72aa0d0d062e81c622d162"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:6db524b8a58cc4b92c32fcbbad770e4a282c61836de179d73637acd6fe7453eb"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.armv7l-linux-musleabihf.tar.gz"
+        tarball_hash = "sha256:89348dc6adc54b07deae370a4904c9bdd384b85d4146018a8a969baa1925b8a6"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.armv7l-linux-musleabihf.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:9528f903d42d7e8871f536d0117fcc2b541a5b85"
+    treehash = "sha1:164bb417a79fa9d745793ac8dec56ee7b07a4d1a"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:e87430f6659bc0b98b5b39bfe993894b2c2448e70182ed8c6468b58dba48d931"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.armv7l-linux-musleabihf.tar.gz"
+        tarball_hash = "sha256:7e18e986de7521ec75a652fc3d3cd46ecd6be99030d5eaa694d450a7b75eaba3"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.armv7l-linux-musleabihf.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -716,14 +716,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "x86_64-w64-mingw32"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:e36e5da036e9a183773ab5d403fe7ce7c4d1a408"
+    treehash = "sha1:96f148be7d8a422b28fec74005768b6f1844d28c"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:85237c5172c18e66c40f6b1f93e9f616174257bd6ebfafeb04427de94aab2392"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.x86_64-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:ac919b6665614c28c1b4a25c39f391cfdd222a8b1e02bc509ae9089c3d02d1d6"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.x86_64-w64-mingw32.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -748,22 +748,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:8713cbc4a796554e54c7f2db8f5985124dbec927"
+    treehash = "sha1:41936de29e57a285de1b6680f9b1249a8ab5d502"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:3b6c91ee2f27e7c6d281b2aa0f34a4f57fbe8af6ff7ae1d92d248f1c0969369d"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.x86_64-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:e63e102722407c56431833f0ac39b3ec5d50a49f0f4f2189140ff947f6e8dbd4"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.x86_64-w64-mingw32.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:4b29f01ebb22c3416867b23e35de7f804a9e1902"
+    treehash = "sha1:221456a7b49f5e04492bb42ef9eb764156fab228"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:b56ef02c7cc4c0ab79e7036981f17afbc613c104af6dc6d10f62435100d1728a"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.x86_64-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:dc94d24181d1a5cb8206c14424f30113092cd6617078e446c8ddfdbecf4b1f57"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.x86_64-w64-mingw32.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -775,14 +775,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "i686-w64-mingw32"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:d044557adeef71d0d596d0fafc1ffddb295c2a38"
+    treehash = "sha1:4cad7344526a54cb38b2cd59633ac4b14e7a4161"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:57653950d4302731f7e7049fc3263c3b8e505ba0c045d5c9673b857428cea602"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.i686-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:177fc8048d8d52d47f86957984925c321eb2aef4d4c2e23a803626b46dc893a0"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.i686-w64-mingw32.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -807,22 +807,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:b05e9dd2608a7509def80143e852cf32a69e05a2"
+    treehash = "sha1:db93aec7fc3714b66350b64a00d8dfb88baf4cab"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:e336ba5aab76cd39003ae064c0a8d3ac8a16b2fe2066aea9f1acb1c7b67d768a"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.i686-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:c3af43e55fcb42e17bd43094f9590417532d3acc03241062d8ba05c3fb9ec495"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.i686-w64-mingw32.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:af54d5c46d917ec9933e65afe64856f774361f63"
+    treehash = "sha1:e31a313b99412e68c0335066229152d959a424c0"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:5de0eb17cc257d3c6c7a4bebaa20bc1440520ade6b22bc4e1b0ada4f535cbc7f"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.i686-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:514ce745aa8e8d8b6130f6e0118551c35aa6e4a4ae8ba64a2a7e7dc032ff5c16"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.i686-w64-mingw32.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -834,14 +834,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "x86_64-apple-darwin14"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:590d680fee1e3a099c4ce81405640bfbb47af7b4"
+    treehash = "sha1:060b727cdd81dab7214d09e3f9ee6c11515bc688"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:f27348abdb900ccf7574290196372f3906cf26bfcb20ca0a588cbac6192e269a"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.x86_64-apple-darwin14.tar.gz"
+        tarball_hash = "sha256:3763011a7e8c9b05bf14bb69803b6389672d0ad7b9f8d221e39a057ce7329530"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.x86_64-apple-darwin14.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -866,22 +866,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:31d3c20aea864baeedbe698dbb78da8d73418f21"
+    treehash = "sha1:7fb49fed0d6cd4b45b5ffdf645a810404ed2624d"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:f64de5097eb5298f5463af4b296ad64ed4c13f66eddbb2b8387de4913c84cd06"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.x86_64-apple-darwin14.tar.gz"
+        tarball_hash = "sha256:8ee7d5ea4b8abffe137283a6bcdaa9d9d8370b29768369933f298b04f3d68680"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.x86_64-apple-darwin14.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:213e932b6e3cce084b57bc219309cee4abe90891"
+    treehash = "sha1:a4867852b0b0ccb91134adce8eb9f2e55094e99a"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:b306e332c7ff5bd4eb9bd7c43972c281eb6827ba5f12c58bd69d501f5669efc9"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.x86_64-apple-darwin14.tar.gz"
+        tarball_hash = "sha256:39bc4b4e518eeb569f5f52015b35b177ebef6b7ff5b4e3bba5a032117680ac3c"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.x86_64-apple-darwin14.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -893,14 +893,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "aarch64-apple-darwin20"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:686f46dadd331e06c59cb33a0f7b546c014eb049"
+    treehash = "sha1:753abea8fe04f411f7e54a949acefe9e87323d16"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:531246f7eebd92e984c327cb8abac62a8a8ab2e345abe5eba1579a958d251296"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.aarch64-apple-darwin20.tar.gz"
+        tarball_hash = "sha256:e05dabdb131ad1cf76889464cfc22c72d2ca1100e0382749c34b8555dc4a9dba"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.aarch64-apple-darwin20.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -925,22 +925,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:6713f4a823ddb452368a75b8db8cab35e82088e6"
+    treehash = "sha1:d33456255bea6e10d1da77d476bf3db012ca20a1"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:49987ea84d3799642946a665c80d46801b34783f7df9fd1bb1b3a35239e3b9c7"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.aarch64-apple-darwin20.tar.gz"
+        tarball_hash = "sha256:8fcd775de009350dda94d784b576afd94410e6e5a7ff4560582269ef07410381"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.aarch64-apple-darwin20.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:6d5f2c3541e1fb1deda3053e1ddad8768cbf1ce8"
+    treehash = "sha1:fb89e81e8492bbc53a69d6315a194a09406fc05b"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:ce50c4cb4e859ab48f3e132cd4b19ac9dd9b9a8a2231b0a264838b547d9f649d"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.aarch64-apple-darwin20.tar.gz"
+        tarball_hash = "sha256:1ee89f3a73d51e832b1b319a3fb38df7200fd42f6c84990d680a1e76da8d71ef"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.aarch64-apple-darwin20.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -952,14 +952,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "x86_64-unknown-freebsd14.1"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:0f7083819f6a6aa7ca08776669759970f5739a85"
+    treehash = "sha1:6ba196d128dcfb42ca1465aff9de8745408caeb0"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:4413f7db692b6b95f902993345ae0302985a7dd0526b37778ad0a646494ff851"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.x86_64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:d18a54a95fc0b146a67543215930d99bfb8a1c3307d8d10ac089d00fde29e6db"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.x86_64-unknown-freebsd14.1.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -984,22 +984,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:762ecad1e446bc776c6ed792bf0d0a7c8dedcf53"
+    treehash = "sha1:cce703ee73a39499f8b2d6a0373ca95e4aa7be56"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:bf50bb893b04867a933252db29593bab78dee31e51dd990839e59ec712bb1692"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.x86_64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:99519220f0a1d6f2c49dd574b3f6f2a7da16c3d7412ec4ed8d58b03997ee9586"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.x86_64-unknown-freebsd14.1.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:49e7b48e169fea93da00e263d5040d7661fc920c"
+    treehash = "sha1:13647f03f173c93f6c2188bf6f253bf64f547588"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:bd1feb9ed9e3f1aa63f91842c65fad38c33415bb21ffa8df2a42a0f1291802cd"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.x86_64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:b51920bd2fe22620cb0d06019d9b85e56caf581ebad988add9762cdf112201ce"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.x86_64-unknown-freebsd14.1.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
@@ -1011,14 +1011,14 @@ src_version = "3.101.0"
 name = "LAME"
 platform = "aarch64-unknown-freebsd14.1"
 lazy = "false"
-src_version = "3.101.0"
+src_version = "4.1.0"
 
     [builds.artifact]
-    treehash = "sha1:f187bb12b5a540509e8f3f77226ee098a1568118"
+    treehash = "sha1:9350ea9ef4ce8ed0d345486d3fbd89a3825ef02b"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:154055f99aebde23eed811e45d1e5d55d2d974d1caf6771824135329419a6c57"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME.v3.101.0.aarch64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:223628fd951d68ba69b7376345b0e4e4ac76d28a7288e41f8fa70cf5417aca68"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME.v4.1.0.aarch64-unknown-freebsd14.1.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -1043,22 +1043,22 @@ src_version = "3.101.0"
     deps = ["mpg123_jll.libmpg123"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:67016066ce96bf01704e07e59cade688404bbd0b"
+    treehash = "sha1:97b9a84a524e84c542ecae5ad961d58898d17c5d"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:51b5ae33b94a6b40aa724dbcf4fa71e4d7bcb33670abb8ea2b4051beafcb74a2"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-extract_log.v3.101.0.aarch64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:45dc2b7d868ab02e192c457385c86c66bf172dea860ded4c1b7c1ac7df62c0a7"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-extract_log.v4.1.0.aarch64-unknown-freebsd14.1.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:f6ea817f7bc82aca2c70fe48d5f51f6a5d6500a9"
+    treehash = "sha1:2d138620d1fae1d340487f668ca0e862fb95ce1b"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:f7c67e97d37fbd018b1f51ce4d27aa85def68dee9c05dadc64a85ee2c7b72c0c"
-        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v3.101.0/LAME-build_log.v3.101.0.aarch64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:45966a8968c45436a747daeba1d2707bad7e5ff17c5970811135c036fb090ead"
+        url = "https://github.com/JuliaBinaryWrappers/LAME_jll.jl/releases/download/LAME-v4.1.0/LAME-build_log.v4.1.0.aarch64-unknown-freebsd14.1.tar.gz"
 
     [[builds.sources]]
-    treehash = "sha1:82a276778218fed8ea4c325b0e7fa9582fd14665"
-    url = "https://downloads.sourceforge.net/project/lame/lame/3.101/lame-3.101.tar.gz"
+    treehash = "sha1:4c62313794ec453c402abee697a38fa75cf730de"
+    url = "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz"
 
     [builds.callback_defs]
 
